@@ -1,0 +1,7 @@
+[build]
+  command = "bunx convex deploy --cmd 'bun run build'"
+  publish = "dist/client"
+
+[dev]
+  command = "bun run dev"
+  port = 3000
